@@ -3,9 +3,6 @@
 **A robust Next.js newsletter `Next.js Weekly` is sponsoring me** 💖
 [![NextjsWeekly banner](./assets/next-js-weekly.png)](https://nextjsweekly.com/)
 
-**An outstanding Git-based CMS `Outstatic` is also sponsoring me** 💖
-[![Outstatic banner](./assets/outstatic-banner-dark.jpg)](https://outstatic.com/?utm_source=github&utm_medium=readme&utm_campaign=next-mdx-remote-client)
-
 A warm thanks 🙌 to [@ErfanEbrahimnia](https://github.com/ErfanEbrahimnia), [@avitorio](https://github.com/avitorio), [@recepkyk](https://github.com/recepkyk), and [@LSeaburg](https://github.com/LSeaburg) for the [support](https://github.com/sponsors/ipikuka) 💖
 
 ---
@@ -201,8 +198,6 @@ Thank you for supporting open source! 🙌
   – Remark plugin to add custom containers with customizable properties in markdown
 - [`remark-ins`](https://www.npmjs.com/package/remark-ins)
   – Remark plugin to add `ins` element in markdown
-- [`remark-underline-u`](https://www.npmjs.com/package/remark-underline-u)
-  – Remark plugin to add `u` element in markdown
 - [`remark-flexible-paragraphs`](https://www.npmjs.com/package/remark-flexible-paragraphs)
   – Remark plugin to add custom paragraphs with customizable properties in markdown
 - [`remark-flexible-markers`](https://www.npmjs.com/package/remark-flexible-markers)
@@ -213,6 +208,8 @@ Thank you for supporting open source! 🙌
   – Remark plugin to remove import and/or export statements (mdxjsEsm)
 - [`remark-mdx-remove-expressions`](https://www.npmjs.com/package/remark-mdx-remove-expressions)
   – Remark plugin to remove MDX expressions within curlybraces {} in MDX content
+- [`remark-underline-u`](https://www.npmjs.com/package/remark-underline-u)
+  – Remark plugin to add `u` element in markdown
 
 ### My Rehype Plugins
 
